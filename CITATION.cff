@@ -1,0 +1,18 @@
+cff-version: 1.0.1
+message: "Please cite this project using these metadata."
+authors:
+  - family-names: Oliveira
+    given-names: Eduardo 
+  - family-names: Batista
+    given-names: Gabriel
+  - family-names: Pereira
+    given-names: Vinicius
+  - name-suffix: "Professor"
+    given-names: Mario
+    family-names: Buratto
+    affiliation: "PUC Minas"
+title: "Mini Maquina de Vendas"
+version: 1.0.0
+date-released: 2025-12-17
+url: "https://github.com/Eduardo-asl-Oliveira/Mini_Maquina_de_Vendas"
+
